@@ -10,7 +10,7 @@ jdbc:mysql://localhost:3306/thirdeye?allowPublicKeyRetrieval=true&
 * add env variables or overwrite the values in the properties "incubator-pinot/thirdeye/thirdeye-dashboard/config/persistence.yml"
 
 * in `incubator-pinot/thirdeye/thirdeye-frontend/pom.xml`
-replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments> with `<arguments>run build --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments>`
+replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments>` with `<arguments>run build --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments>`
 
 ### To disable Google login or to use default login
 * make `authEnabled: true` in `incubator-pinot/thirdeye/thirdeye-dashboard/config/dashboard.yml`
