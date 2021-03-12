@@ -13,7 +13,7 @@ jdbc:mysql://localhost:3306/thirdeye?allowPublicKeyRetrieval=true&
 replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments>` with `<arguments>run build --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments>`
 
 ### To disable Google login or to use default login
-* make `authEnabled: true` in `incubator-pinot/thirdeye/thirdeye-dashboard/config/dashboard.yml`
+* make `authEnabled: false` in `incubator-pinot/thirdeye/thirdeye-dashboard/config/dashboard.yml`
 
 * in `incubator-pinot/thirdeye/thirdeye-frontend/app/pods/components/login-form/template.hbs` replace existing code with 
 ```
