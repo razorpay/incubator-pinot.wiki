@@ -5,6 +5,8 @@
 
 * After clone, `cd thirdeye` (all your work on thirdeye will be in this folder only)
 
+* git checkout `rzp-master` (branch for all the RZP related changes and stability fixes)
+
 * Add env variables in `zshrc or bashrc` file or overwrite the values of (?$MYSQL_HOSTNAME, ?$MYSQL_PORT ...) in the properties `incubator-pinot/thirdeye/thirdeye-dashboard/config/data-sources/data-sources-config.yml`
 ```
 Eg: //?$MYSQL_HOSTNAME:?$MYSQL_PORT/?$THIRDEYE_DATABASE?allowPublicKeyRetrieval=true&
