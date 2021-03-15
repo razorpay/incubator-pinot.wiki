@@ -15,7 +15,7 @@ with
 
 jdbc:mysql://localhost:3306/thirdeye?allowPublicKeyRetrieval=true&
 ```
-* Add env variables or overwrite the values in the properties "incubator-pinot/thirdeye/thirdeye-dashboard/config/persistence.yml"
+* Add env variables or overwrite the values in the properties `incubator-pinot/thirdeye/thirdeye-dashboard/config/persistence.yml`
 
 * in `incubator-pinot/thirdeye/thirdeye-frontend/pom.xml`
 replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments>` with `<arguments>run build --prod --output-path=../thirdeye-dashboard/src/main/resources/app</arguments>`
