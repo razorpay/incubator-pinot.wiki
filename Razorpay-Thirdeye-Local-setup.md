@@ -53,13 +53,17 @@ replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-d
 * Alternatively, If you want to use webhook url (which is actually easy to get for yourself following this [link](https://api.slack.com/messaging/webhooks) and make few changes to the code in `commons/ThirdEyeSlackClient.java` please refer to this [code](https://github.com/razorpay/incubator-pinot/blob/9923d049dd1737f2e1d9be5cc02a22f570016952/thirdeye/thirdeye-pinot/src/main/java/org/apache/pinot/thirdeye/notification/commons/ThirdEyeSlackClient.java)
 * If this too much, get a test `SLACK_TOKEN` from our IT team
 * Alert detection runs on a destination DB. It can be postgres or mysql. Use the steps mentioned [here](https://docs.google.com/document/d/1VaY4L-5uOnjkh2gkkZ6gp6R_Pun9qXjI9pBrfBX1ua8/edit) to create destination db and tables in it
+* Use random data injector (mentioned below) for creating anomaly data in the destination db and then run both FrontEnd and BackEnd apps of ThirdEye
 
-### build options
+### Build options
 * run `mvn clean install -Dmaven.test.skip=true` for building both thirdeye-frontend and thirdeye-backend
 * run `mvn clean install -Dmaven.test.skip=true -DskipTests -Dmaven.javadoc.skip=true -rf :thirdeye` for building only thirdeye-backend. useful for changes made in thirdeye backend code (except `incubator-pinot/thirdeye/thirdeye-frontend`)
 * To speed up the exec, following command will run Multi threaded Maven build
 `mvn -T 4C clean install -Dmaven.test.skip=true -DskipTests -Dmaven.javadoc.skip=true -rf :thirdeye` for building only thirdeye-backend. useful for changes made in thirdeye backend code (except `incubator-pinot/thirdeye/thirdeye-frontend`)
 
-### exec
+### Execution
 * In terminal and under thirdeye folder, run command `./run-backend.sh` and open another terminal tab/window exec command `./run-frontend.sh` 
 * then open http://localhost:1426 in your browser and click on login (default username and password are empty values)
+
+### Random Data Injector
+* To create Anomaly data, execute the java file `thirdeye/thirdeye-pinot/src/main/java/org/apache/pinot/thirdeye/misc/RandomDataInjector.java` by providing local destination-db(postgres for eg) credentials in the file. This is a java file with `main` method, so `javac <filename>` and `java <filename>` will do the execution
