@@ -67,3 +67,9 @@ replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-d
 
 ### Random Data Injector
 * To create Anomaly data, execute the java file `thirdeye/thirdeye-pinot/src/main/java/org/apache/pinot/thirdeye/misc/RandomDataInjector.java` by providing local destination-db(postgres for eg) credentials in the file. Refer this [PR](https://github.com/razorpay/incubator-pinot/pull/37)
+* To execute RandomDataInjector.java file, 
+  * Make sure you are executing from "/incubator-pinot/thirdeye"
+  * Download the postgres and sql connectors from [here](https://razorpay.slack.com/archives/CU5GKS8MQ/p1615976361019200)
+  * Execute `javac thirdeye-pinot/src/main/java/org/apache/pinot/thirdeye/misc/RandomDataInjector.java` (generates class file in org/apache/pinot/thirdeye/misc folder)
+  * Execute `cd thirdeye-pinot/src/main/java`
+  * Execute `java -cp .:/<Users>/<UserName>/Downloads/mysql-connector-java-5.1.32.jar:/<Users>/<UserName>/postgresql-42.2.19.jre6.jar org.apache.pinot.thirdeye.misc.RandomDataInjector` (jar files path is referred from Downloads, if not change to respective folder path)
