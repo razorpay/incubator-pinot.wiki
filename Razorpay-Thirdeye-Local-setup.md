@@ -72,4 +72,4 @@ replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-d
   * Download the postgres and sql connectors from [here](https://razorpay.slack.com/archives/CU5GKS8MQ/p1615976361019200)
   * Execute `javac thirdeye-pinot/src/main/java/org/apache/pinot/thirdeye/misc/RandomDataInjector.java` (generates class file in org/apache/pinot/thirdeye/misc folder)
   * Execute `cd thirdeye-pinot/src/main/java`
-  * Execute `java -cp .:/Users/<UserName>/Downloads/mysql-connector-java-5.1.32.jar:/Users/<UserName>/postgresql-42.2.19.jre6.jar org.apache.pinot.thirdeye.misc.RandomDataInjector` (jar files path is referred from "/Users/<UserName>/Downloads". if not, change to corresponding folder path)
+  * Execute `java -cp .:/Users/UserName/Downloads/mysql-connector-java-5.1.32.jar:/Users/UserName/postgresql-42.2.19.jre6.jar org.apache.pinot.thirdeye.misc.RandomDataInjector` (jar files path is referred from "/Users/UserName/Downloads". if not, change to corresponding folder path)
