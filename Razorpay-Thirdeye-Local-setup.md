@@ -66,4 +66,4 @@ replace `<arguments>run build:${THIRDEYE_ENV} --prod --output-path=../thirdeye-d
 * then open http://localhost:1426 in your browser and click on login (default username and password are empty values)
 
 ### Random Data Injector
-* To create Anomaly data, execute the java file `thirdeye/thirdeye-pinot/src/main/java/org/apache/pinot/thirdeye/misc/RandomDataInjector.java` by providing local destination-db(postgres for eg) credentials in the file. This is a java file with `main` method, so `javac <filename>` and `java <filename>` will do the execution. Refer this [PR](https://github.com/razorpay/incubator-pinot/pull/37)
+* To create Anomaly data, execute the java file `thirdeye/thirdeye-pinot/src/main/java/org/apache/pinot/thirdeye/misc/RandomDataInjector.java` by providing local destination-db(postgres for eg) credentials in the file. Refer this [PR](https://github.com/razorpay/incubator-pinot/pull/37)
